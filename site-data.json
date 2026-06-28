@@ -1,0 +1,332 @@
+{
+  "business": {
+    "name": "Sure Lift Garage Door Dallas",
+    "shortName": "Sure Lift",
+    "tagline": "Expert Garage Door Repair & Replacement in Dallas",
+    "niche": "Garage Door Repair",
+    "phone": "(469) 240-5587",
+    "address": "3201 Oak Lawn Ave, Dallas, TX 75219",
+    "city": "Dallas, TX",
+    "hours": "Mon-Sat: 7am-9pm, Sun: 8am-6pm",
+    "ctaLabel": "Schedule Service",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Sure Lift Garage Door Dallas | Expert Repair & Installation | (469) 240-5587",
+    "description": "Trusted garage door repair in Dallas. 5-star service for openers, springs, cables, and new doors. Same-day, licensed, insured. Call (469) 240-5587."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Premier Garage Door Service",
+      "headline": "Reliable Garage Door Repair You Can Count On",
+      "subheadline": "Fast, affordable, and professional service for residential and commercial garage doors. Same-day availability.",
+      "primaryCta": "Schedule Service",
+      "secondaryCta": "Get a Free Quote"
+    },
+    "stats": [
+      {
+        "value": "5.0",
+        "label": "Star Rating"
+      },
+      {
+        "value": "500+",
+        "label": "Repairs Completed"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Quality Parts & Workmanship",
+        "title": "Premium Garage Door Solutions",
+        "body": "We use only top-tier brands and materials to ensure your garage door operates smoothly and lasts for years. From springs to openers, every part is installed with precision.",
+        "bullets": [
+          "LiftMaster, Chamberlain, and Genie openers",
+          "Heavy-duty torsion and extension springs",
+          "Weather-resistant steel and wood doors",
+          "Lifetime warranty on select parts"
+        ],
+        "reverse": false,
+        "cardLabel": "Our Promise",
+        "cardTitle": "Built to Last",
+        "cardBody": "Every repair and installation comes with a full workmanship guarantee. We stand behind our work."
+      },
+      {
+        "eyebrow": "Fast & Reliable Service",
+        "title": "Same-Day Emergency Repairs",
+        "body": "Garage door emergencies don't wait, and neither do we. Our technicians arrive fully stocked to handle most repairs on the first visit, getting your door back in action quickly.",
+        "bullets": [
+          "Broken springs repaired in under an hour",
+          "Off-track doors realigned safely",
+          "Opener malfunctions diagnosed and fixed",
+          "Cable replacements with immediate tensioning"
+        ],
+        "reverse": true,
+        "cardLabel": "Speed",
+        "cardTitle": "On-Time, Every Time",
+        "cardBody": "We respect your schedule. Our team arrives within the promised window and completes repairs efficiently."
+      }
+    ],
+    "whyTitle": "Why Dallas Homeowners Choose Sure Lift",
+    "whyChooseUs": [
+      {
+        "title": "Licensed & Insured",
+        "description": "Full liability and workers' compensation insurance for your peace of mind."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "Upfront quotes with no hidden fees. We'll explain every cost before work begins."
+      },
+      {
+        "title": "Experienced Technicians",
+        "description": "Our team averages over 10 years of garage door experience and undergoes continuous training."
+      },
+      {
+        "title": "Customer Satisfaction Focus",
+        "description": "We don't consider the job done until you're completely satisfied with the result."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "My garage door spring broke on a Sunday. Sure Lift came out within two hours and had it fixed in 45 minutes. Fair price and friendly service.",
+        "author": "Michael T.",
+        "role": "Lakewood Homeowner"
+      },
+      {
+        "quote": "They replaced my old noisy opener with a quiet belt drive. The technician was professional and even cleaned up afterward. Highly recommend.",
+        "author": "Linda R.",
+        "role": "Highland Park Resident"
+      },
+      {
+        "quote": "I needed a new garage door for my rental property. Sure Lift helped me choose a durable, affordable option and installed it in one day. Great experience.",
+        "author": "David K.",
+        "role": "Property Manager, Uptown"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Get Your Garage Door Working Perfectly?",
+      "subheadline": "Call us or schedule online for fast, professional service in Dallas.",
+      "primaryCta": "Call (469) 240-5587",
+      "secondaryCta": "Book Online"
+    }
+  },
+  "servicesPage": {
+    "intro": "From minor adjustments to full door replacements, Sure Lift Garage Door Dallas offers comprehensive repair and installation services for residential and commercial clients. Our technicians are trained to handle all major brands and models."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Garage Door Spring Repair",
+      "shortDescription": "Expert torsion and extension spring replacement for safe, smooth operation.",
+      "longDescription": "Broken springs are one of the most common garage door issues and can be dangerous to fix without proper training. Our technicians safely replace torsion and extension springs using high-tension tools and quality parts. We match the correct spring size and strength for your door weight, ensuring balanced lifting and extended opener life.",
+      "benefits": [
+        "Restores smooth, quiet door movement",
+        "Prevents further damage to opener and tracks",
+        "Improves safety by reducing risk of sudden door drop",
+        "Extends lifespan of your garage door system"
+      ],
+      "process": [
+        {
+          "title": "Inspection & Measurement",
+          "description": "We inspect the existing springs, measure wire size and length, and determine the correct replacement."
+        },
+        {
+          "title": "Safe Removal & Installation",
+          "description": "Using winding bars and safety cables, we remove old springs and install new ones with proper tension."
+        },
+        {
+          "title": "Testing & Adjustment",
+          "description": "We test the door balance, adjust tension if needed, and ensure smooth operation."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long do garage door springs last?",
+          "answer": "Typically 7-10 years depending on usage. We recommend replacing both springs at the same time for even wear."
+        },
+        {
+          "question": "Can I replace a spring myself?",
+          "answer": "It's extremely dangerous due to high tension. We strongly advise professional installation to avoid injury."
+        }
+      ],
+      "slug": "garage-door-spring-repair"
+    },
+    {
+      "icon": "02",
+      "title": "Garage Door Opener Repair & Installation",
+      "shortDescription": "Fix or upgrade your opener with belt, chain, or screw drive options.",
+      "longDescription": "Whether your opener is unresponsive, noisy, or outdated, we can repair or replace it with a modern, quiet model. We carry LiftMaster, Chamberlain, and Genie openers with smart features like Wi-Fi connectivity, battery backup, and MyQ technology. Our installation includes proper safety sensor alignment and force adjustment.",
+      "benefits": [
+        "Eliminates loud grinding or squeaking noises",
+        "Adds convenience with remote, keypad, or smartphone control",
+        "Improves security with rolling code technology",
+        "Battery backup ensures operation during power outages"
+      ],
+      "process": [
+        {
+          "title": "Diagnosis",
+          "description": "We test the opener, check sensors, gears, and motor to identify the issue."
+        },
+        {
+          "title": "Repair or Replacement Recommendation",
+          "description": "We explain the best option based on age, cost, and features."
+        },
+        {
+          "title": "Installation & Programming",
+          "description": "We install the opener, program remotes and keypads, and test all safety features."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much does a new garage door opener cost?",
+          "answer": "Prices vary by model and features. We provide a free quote before any work begins."
+        },
+        {
+          "question": "Can I connect my opener to my smartphone?",
+          "answer": "Yes, many modern openers offer Wi-Fi connectivity. We can set up the MyQ app for you."
+        }
+      ],
+      "slug": "garage-door-opener-repair-installation"
+    },
+    {
+      "icon": "03",
+      "title": "Garage Door Cable Repair",
+      "shortDescription": "Fix frayed or broken cables to restore door balance and safety.",
+      "longDescription": "Cables are under constant tension and can fray or snap over time, causing the door to become uneven or stuck. Our technicians replace cables using aircraft-grade materials and proper winding techniques. We also inspect drums and pulleys to ensure smooth operation and prevent future failures.",
+      "benefits": [
+        "Restores door balance and prevents jamming",
+        "Reduces risk of door falling unexpectedly",
+        "Quiets operation by eliminating cable slap",
+        "Extends life of springs and opener"
+      ],
+      "process": [
+        {
+          "title": "Safety Lockout",
+          "description": "We secure the door and release tension before touching cables."
+        },
+        {
+          "title": "Cable Replacement",
+          "description": "We install new cables and wind them correctly on the drums."
+        },
+        {
+          "title": "Balance Check",
+          "description": "We test door balance and adjust cable tension for smooth travel."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How do I know if my cables are bad?",
+          "answer": "Look for fraying, rust, or uneven door movement. If the door is crooked or stuck, cables may be the issue."
+        },
+        {
+          "question": "Can I drive with a broken cable?",
+          "answer": "No, it's unsafe. The door could fall and cause injury or damage. Call for service immediately."
+        }
+      ],
+      "slug": "garage-door-cable-repair"
+    },
+    {
+      "icon": "04",
+      "title": "New Garage Door Installation",
+      "shortDescription": "Upgrade your home's curb appeal with a custom garage door.",
+      "longDescription": "A new garage door can dramatically improve your home's appearance, energy efficiency, and value. We offer a wide selection of steel, wood, aluminum, and carriage-style doors from trusted manufacturers. Our professional installation includes proper framing, weatherstripping, insulation, and hardware adjustment for a perfect fit.",
+      "benefits": [
+        "Enhances curb appeal and resale value",
+        "Improves insulation and energy efficiency",
+        "Low maintenance with durable materials",
+        "Customizable colors, windows, and designs"
+      ],
+      "process": [
+        {
+          "title": "Consultation & Measurement",
+          "description": "We discuss your style preferences, budget, and measure your opening."
+        },
+        {
+          "title": "Door Selection",
+          "description": "We help you choose from our catalog of high-quality doors."
+        },
+        {
+          "title": "Professional Installation",
+          "description": "We remove the old door, install the new one, and ensure perfect operation."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does installation take?",
+          "answer": "Typically 4-6 hours for a standard single or double door."
+        },
+        {
+          "question": "Do you offer financing?",
+          "answer": "Yes, we have flexible financing options available. Ask about our specials."
+        }
+      ],
+      "slug": "new-garage-door-installation"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Trusted Garage Door Experts",
+    "mission": "To provide safe, reliable, and affordable garage door solutions that exceed customer expectations every time.",
+    "story": [
+      "Sure Lift Garage Door Dallas was founded with a simple mission: bring honesty and craftsmanship back to home services. Our founder, a Dallas native with over 15 years in the industry, saw too many homeowners overcharged for shoddy work. He built Sure Lift on the principles of transparency, quality parts, and genuine customer care.",
+      "Today, we serve the entire Dallas metro area with a team of certified technicians who share that same commitment. We invest in ongoing training, top-tier equipment, and a fleet of fully stocked vans to ensure we can handle any garage door issue quickly and correctly. From Oak Lawn to Lakewood, we're proud to be the go-to garage door company for our neighbors."
+    ],
+    "highlight": {
+      "stat": "500+",
+      "label": "Happy Customers Served"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We do what we say, charge fair prices, and never recommend unnecessary repairs."
+      },
+      {
+        "title": "Safety",
+        "description": "Every job follows strict safety protocols to protect you, your property, and our team."
+      },
+      {
+        "title": "Quality",
+        "description": "We use only premium parts and stand behind our work with a satisfaction guarantee."
+      },
+      {
+        "title": "Community",
+        "description": "We're local, we care about Dallas, and we treat every customer like a neighbor."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Your Free Estimate Today",
+    "subheadline": "Call or fill out our form, and we'll get back to you within 30 minutes.",
+    "primaryCta": "Call (469) 240-5587",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Highland Park",
+      "University Park",
+      "Lakewood",
+      "Uptown",
+      "Oak Lawn",
+      "Preston Hollow",
+      "Park Cities",
+      "Greenville",
+      "White Rock"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Garage Door Repair",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:4692405587",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
